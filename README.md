@@ -17,7 +17,7 @@ This source code repository contains an obfuscated example
 of a quine, written in the ANSI C dialect. Furthermore,
 programmers challenge themselves to create the smallest
 possible quine for a given programming language and this
-example is particularly short quine.
+example is a particularly short quine.
 
 As of December 2020, the shortest quine written in a major
 programming language (also known as a "_proper_" quine)
@@ -27,6 +27,16 @@ is a 21 character long JavaScript ES6 script
 ```js
 ($=_=>`($=${$})()`)()
 ```
+
+## Why is it "obfuscated"?
+
+For the purposes of creating a straight-forward quine I had
+to apply some techniques used in obfuscated source code
+creation, i.e. I did not use newlines to avoid inserting
+a bunch of `10`s ([decimal representation for the ASCII
+character for a "_newline_"](#ref-4) [4]) in the `printf()`'s
+parameters. Plus, it shortened the source code significantly
+which is always fun (and challenging)!
 
 ## Why in ANSI C?
 
@@ -43,3 +53,5 @@ this [Stack Overflow answer](https://stackoverflow.com/a/341974).
 <a name="ref-2"></a>[2] Quine (computing), Wikipedia, https://en.wikipedia.org/wiki/Quine_(computing)
 
 <a name="ref-3"></a>[3] Ben Almen's GitHub-Gist comments, GitHub-Gist, https://gist.github.com/cowboy/6966747ad374fb97b0ab?permalink_comment_id=3552998#gistcomment-3552998
+
+<a name="ref-4"></a>[4] ASCII, Wikipedia, https://en.wikipedia.org/wiki/ASCII
